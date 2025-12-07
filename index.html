@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singly Linked List Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Singly Linked List Visualizer</h1>
+
+    <div class="container">
+
+        <!-- Input Panel -->
+        <div class="panel">
+            <input type="text" id="value-input" placeholder="Enter value">
+            <input type="number" id="position-input" placeholder="Enter position">
+
+            <div class="button-grid">
+                <button id="insert-head">Insert Head</button>
+                <button id="insert-tail">Insert Tail</button>
+                <button id="insert-position">Insert at Position</button>
+
+                <button id="delete-head">Delete Head</button>
+                <button id="delete-tail">Delete Tail</button>
+                <button id="delete-position">Delete at Position</button>
+
+                <button id="search">Search</button>
+            </div>
+
+            <div id="status-bar"></div>
+        </div>
+
+        <!-- Visual Linked List -->
+        <div id="list-visual"></div>
+
+        <!-- Data Displays -->
+        <div id="array-display"></div>
+        <div id="pointers-display"></div>
+
+        <!-- Explanation Area -->
+        <textarea id="explanation" placeholder="Explanation will appear here..." readonly></textarea>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
